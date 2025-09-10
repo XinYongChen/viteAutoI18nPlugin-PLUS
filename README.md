@@ -27,3 +27,6 @@ npm run dev
 ```sh
 npm run build
 ```
+
+
+多语言生成，项目国际化，支持拆分多个json文件
